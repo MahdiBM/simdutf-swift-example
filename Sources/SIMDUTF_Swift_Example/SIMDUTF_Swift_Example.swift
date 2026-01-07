@@ -15,6 +15,7 @@ struct SIMDUTF_Swift_Example {
             return
         }
 
+        /// Pass a swift `Span` to `simdutf`'s C++ functions.
         let isASCII = simdutf.validate_ascii(line.utf8Span.span)
 
         print("simdutf.validate_ascii says \(line.debugDescription) is \(isASCII ? "ASCII" : "NOT ASCII")!")
