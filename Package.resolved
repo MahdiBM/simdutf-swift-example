@@ -1,0 +1,15 @@
+{
+  "originHash" : "51abbd348c1a3dd020b582984a197ea0e77e060ffac21839ede33b6290989bb2",
+  "pins" : [
+    {
+      "identity" : "simdutf",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MahdiBM/simdutf.git",
+      "state" : {
+        "branch" : "mmbm-swift-take-2",
+        "revision" : "29e5a88599b6cfee8edf101b05a53deb308d4411"
+      }
+    }
+  ],
+  "version" : 3
+}
